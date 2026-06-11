@@ -28,7 +28,7 @@ function Contact({ language }) {
           title: "LinkedIn",
           value: "linkedin.com/in/paula-alexia-soto-morales",
           action: "Conectar",
-          link: "https://www.linkedin.com/in/paula-alexia-soto-morales",
+          link: "https://www.linkedin.com/in/paula-soto-morales-201122358",
         },
         
       ],
