@@ -1,0 +1,26 @@
+.footer {
+  padding: 30px 8%;
+  background: #0b111b;
+
+  position: relative;
+
+  text-align: center;
+}
+
+.footer::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #12d6a3,
+    transparent
+  );
+}

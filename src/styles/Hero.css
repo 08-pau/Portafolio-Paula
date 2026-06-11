@@ -1,0 +1,367 @@
+.hero {
+  min-height: 100vh;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+  background: #161b24;
+  position: relative;
+  overflow: hidden;
+}
+
+/* RESPLANDOR DIFUMINADO */
+
+.hero::before {
+  content: "";
+  position: absolute;
+
+  width: 700px;
+  height: 700px;
+
+  left: -300px;
+  bottom: -300px;
+
+  background: radial-gradient(
+    circle,
+    rgba(18, 214, 163, 0.12),
+    transparent 70%
+  );
+
+  filter: blur(60px);
+
+  z-index: 1;
+}
+
+.hero-content {
+  width: 45%;
+  z-index: 2;
+}
+
+.hero-small {
+  color: white;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.hero-content h1 {
+  color: #12d6a3;
+  font-size: 5rem;
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.hero-content h2 {
+  color: white;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  color: #d1d5db;
+  line-height: 1.8;
+  margin-bottom: 35px;
+  max-width: 500px;
+}
+
+/* BOTÓN */
+
+.hero-btn {
+  display: inline-block;
+  padding: 15px 35px;
+  background: rgba(18, 214, 163, 0.15);
+  color: #12d6a3;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  border: 1px solid rgba(18, 214, 163, 0.45);
+  box-shadow: 0 0 18px rgba(18, 214, 163, 0.18);
+  transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #12d6a3;
+  color: #111827;
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px rgba(18, 214, 163, 0.35);
+}
+
+/* FOTO */
+
+.hero-image-container {
+  width: 50%;
+  height: 540px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 3;
+  transform: translateX(-40px);
+}
+
+/* GLOW DETRÁS DE LA FOTO */
+
+.hero-image-container::before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(
+    circle,
+    rgba(18, 214, 163, 0.25) 0%,
+    transparent 70%
+  );
+  border-radius: 50%;
+  z-index: 0;
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%,100% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+/* ANILLO GIRATORIO */
+
+.hero-ring {
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    #12d6a3 0%,
+    #12d6a3 30%,
+    transparent 55%,
+    #12d6a3 100%
+  );
+
+  animation: spinRing 3s linear infinite;
+
+  position: absolute;
+  z-index: 1;
+}
+
+.hero-ring::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: #1b1f28;
+}
+
+@keyframes spinRing {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* FOTO */
+
+.hero-glass {
+  width: 385px;
+  height: 385px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.4s ease;
+}
+
+.hero-glass:hover {
+  transform: scale(1.04);
+}
+
+.hero-glass img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 5%;
+  transition: transform 0.5s ease;
+  mix-blend-mode: multiply;
+}
+
+.hero-glass:hover img {
+  transform: scale(1.06);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+
+  width: 900px;
+  height: 900px;
+
+  right: -450px;
+  top: -450px;
+
+  background: radial-gradient(
+    circle,
+    rgba(18, 214, 163, 0.16),
+    transparent 70%
+  );
+
+  filter: blur(80px);
+
+  z-index: 1;
+}
+/* BURBUJAS DECORATIVAS */
+
+.hero-bubble {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(18, 214, 163, 0.28);
+  background: rgba(18, 214, 163, 0.05);
+  backdrop-filter: blur(5px);
+  z-index: 1;
+  animation: floatBubble 8s ease-in-out infinite;
+}
+
+/* izquierda */
+
+.bubble-1 {
+  width: 30px;
+  height: 30px;
+  left: 50px;
+  top: 250px;
+}
+
+.bubble-2 {
+  width: 50px;
+  height: 50px;
+  left: 160px;
+  bottom: 120px;
+  animation-delay: 1s;
+}
+
+.bubble-3 {
+  width: 10px;
+  height: 10px;
+  left: 40px;
+  bottom: 80px;
+  animation-delay: 2s;
+}
+
+.bubble-4 {
+  width: 12px;
+  height: 12px;
+  left: 280px;
+  bottom: 40px;
+  animation-delay: 3s;
+}
+
+/* centro */
+
+.bubble-5 {
+  width: 55px;
+  height: 55px;
+  left: 47%;
+  top: 180px;
+}
+
+.bubble-6 {
+  width: 9px;
+  height: 9px;
+  left: 52%;
+  top: 290px;
+  animation-delay: 1s;
+}
+
+.bubble-7 {
+  width: 25px;
+  height: 25px;
+  left: 51%;
+  bottom: 140px;
+  animation-delay: 2s;
+}
+
+/* derecha */
+
+.bubble-8 {
+  width: 22px;
+  height: 22px;
+
+  right: 240px;
+  top: 110px;
+}
+
+.bubble-9 {
+  width: 60px;
+  height: 60px;
+
+  right: 40px;
+  top: 320px;
+}
+
+.bubble-10 {
+  width: 14px;
+  height: 14px;
+  right: 130px;
+  bottom: 220px;
+  animation-delay: 2s;
+}
+
+@keyframes floatBubble {
+  0%,100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+/* Debajo de la foto */
+
+.bubble-11 {
+  width: 14px;
+  height: 14px;
+
+  position: absolute;
+  right: 420px;
+  bottom: 140px;
+
+  border-radius: 50%;
+  border: 1px solid rgba(18, 214, 163, 0.28);
+  background: rgba(18, 214, 163, 0.08);
+
+  animation: floatBubble 7s ease-in-out infinite;
+}
+
+.bubble-12 {
+  width: 28px;
+  height: 28px;
+
+  position: absolute;
+  right: 280px;
+  bottom: 80px;
+
+  border-radius: 50%;
+  border: 1px solid rgba(18, 214, 163, 0.28);
+  background: rgba(18, 214, 163, 0.05);
+
+  animation: floatBubble 9s ease-in-out infinite;
+}
+
+.bubble-13 {
+  width: 10px;
+  height: 10px;
+
+  position: absolute;
+  right: 180px;
+  bottom: 130px;
+
+  border-radius: 50%;
+  border: 1px solid rgba(18, 214, 163, 0.25);
+  background: rgba(18, 214, 163, 0.08);
+
+  animation: floatBubble 8s ease-in-out infinite;
+}
