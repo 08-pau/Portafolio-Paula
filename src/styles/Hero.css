@@ -365,3 +365,134 @@
 
   animation: floatBubble 8s ease-in-out infinite;
 }
+/* RESPONSIVE HERO */
+
+@media (max-width: 1000px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 130px 6% 80px;
+    gap: 40px;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-description {
+    margin: 0 auto 30px;
+  }
+
+  .hero-image-container {
+    width: 100%;
+    height: 430px;
+    transform: translateX(0);
+  }
+
+  .hero-ring {
+    width: 330px;
+    height: 330px;
+  }
+
+  .hero-glass {
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero-image-container::before {
+    width: 380px;
+    height: 380px;
+  }
+
+  .bubble-5,
+  .bubble-6,
+  .bubble-7,
+  .bubble-8,
+  .bubble-9,
+  .bubble-10,
+  .bubble-12,
+  .bubble-13 {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 120px 5% 70px;
+    min-height: auto;
+  }
+
+  .hero-small {
+    font-size: 1.05rem;
+  }
+
+  .hero-content h1 {
+    font-size: 3.4rem;
+  }
+
+  .hero-content h2 {
+    font-size: 1.25rem;
+  }
+
+  .hero-description {
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+
+  .hero-btn {
+    padding: 13px 26px;
+    font-size: 0.9rem;
+  }
+
+  .hero-image-container {
+    height: 340px;
+  }
+
+  .hero-ring {
+    width: 270px;
+    height: 270px;
+  }
+
+  .hero-glass {
+    width: 245px;
+    height: 245px;
+  }
+
+  .hero-image-container::before {
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero::before {
+    width: 500px;
+    height: 500px;
+    left: -250px;
+    bottom: -250px;
+  }
+
+  .hero::after {
+    width: 500px;
+    height: 500px;
+    right: -260px;
+    top: -260px;
+  }
+
+  .bubble-1 {
+    width: 20px;
+    height: 20px;
+    left: 30px;
+    top: 180px;
+  }
+
+  .bubble-2 {
+    width: 32px;
+    height: 32px;
+    left: 40px;
+    bottom: 80px;
+  }
+
+  .bubble-3,
+  .bubble-4 {
+    display: none;
+  }
+}
